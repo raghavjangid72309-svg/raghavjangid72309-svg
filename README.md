@@ -32,11 +32,11 @@ I’m a first-year computer science student who builds AI-powered apps and full-
       <a href="https://urban-air-quality-assistant-rk3o.onrender.com">Live site ↗</a> · <a href="https://github.com/raghavjangid72309-svg/urban-air-quality-assistant">Code</a></p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://sharegrid-9tiw.vercel.app"><img src="assets/sharegrid.jpg" alt="ShareGrid sign-in screen"></a>
-      <h3>ShareGrid</h3>
-      <p>A campus workspace for sharing equipment. Students browse electronics, lab gear and tools, then book what they need.</p>
-      <p><sub>Next.js · TypeScript · Supabase</sub><br>
-      <a href="https://sharegrid-9tiw.vercel.app">Live site ↗</a> · <a href="https://github.com/raghavjangid72309-svg/sharegrid">Code</a></p>
+      <a href="https://scamshield-web-ta0t.onrender.com"><img src="assets/scamshield.jpg" alt="ScamShield checker with a KYC scam message pasted in"></a>
+      <h3>ScamShield</h3>
+      <p>Checks SMS and WhatsApp messages in English, Hindi and Hinglish for scams, using models I trained myself (TF-IDF baseline, fine-tuned DistilBERT and MuRIL), and highlights the words that gave it away. Test F1 0.95.</p>
+      <p><sub>Python · scikit-learn · PyTorch · FastAPI · Next.js</sub><br>
+      <a href="https://scamshield-web-ta0t.onrender.com">Live site ↗</a> · <a href="https://github.com/raghavjangid72309-svg/scamshield-ai">Code</a></p>
     </td>
   </tr>
   <tr>
