@@ -1,104 +1,104 @@
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:d11a2a,50:1a1033,100:2b6cff&height=260&section=header&text=Raghav%20Jangid&fontSize=62&fontColor=ffffff&fontAlignY=40&desc=%F0%9F%95%B7%EF%B8%8F%20AI%2FML%20Developer%20%7C%20Full-Stack%20%7C%20Builder%20%F0%9F%95%B8%EF%B8%8F&descSize=20&descAlignY=62&animation=twinkling" width="100%" alt="header" />
-
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=2800&pause=900&color=FF2A2A&center=true&vCenter=true&width=640&lines=Swinging+through+code+%F0%9F%95%B8%EF%B8%8F;Building+AI-powered+products+%F0%9F%A4%96;With+great+power+comes+great+commits+%F0%9F%92%BB;Full-stack+%7C+Automation+%7C+Hackathons+%F0%9F%8F%86" alt="Typing SVG" />
+<a href="https://raghav-portfolio-2zn5.onrender.com">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.jpg">
+    <img src="assets/banner-light.jpg" width="100%" alt="Raghav Jangid, full-stack builder and AI/ML developer: big type over stirred ink, from my portfolio">
+  </picture>
 </a>
 
-<br/><br/>
+<p align="center">
+  <a href="https://raghav-portfolio-2zn5.onrender.com"><img src="https://img.shields.io/badge/Portfolio-111214?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/iamraghavjangid/"><img src="https://img.shields.io/badge/LinkedIn-111214?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:raghavjangid72309@gmail.com"><img src="https://img.shields.io/badge/Email-111214?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://mastodon.social/@raghavjangid"><img src="https://img.shields.io/badge/Mastodon-111214?style=for-the-badge&logo=mastodon&logoColor=white" alt="Mastodon"></a>
+</p>
 
-<a href="https://www.linkedin.com/in/iamraghavjangid/"><img src="https://img.shields.io/badge/LinkedIn-2B6CFF?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="mailto:raghavjangid72309@gmail.com"><img src="https://img.shields.io/badge/Email-D11A2A?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-<a href="https://mastodon.social/@raghavjangid"><img src="https://img.shields.io/badge/Mastodon-2B6CFF?style=for-the-badge&logo=mastodon&logoColor=white" alt="Mastodon" /></a>
-<img src="https://komarev.com/ghpvc/?username=raghavjangid72309-svg&label=Views&color=d11a2a&style=for-the-badge" alt="Views" />
+## Hi, I’m Raghav.
 
-</div>
+I’m a first-year computer science student who builds AI-powered apps and full-stack products that people can actually use. Most of what I build starts as a hackathon idea or something I wanted fixed, and I keep going until it works for real people.
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:d11a2a,100:2b6cff&height=4" width="100%" alt="" />
+- **Building:** AI-powered products and full-stack web apps
+- **Learning:** machine learning, Next.js, system design
+- **Open to:** collaborations, hackathons and open source
 
-## 🕸️ About Me
+## Selected work
 
-Hi, I'm **Raghav Jangid** — a Computer Science student and aspiring AI/ML developer who loves building real-world projects and experimenting with new technologies.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://urban-air-quality-assistant-rk3o.onrender.com"><img src="assets/airwise.jpg" alt="AirWise home screen"></a>
+      <h3>AirWise</h3>
+      <p>Live air quality and weather for any city on the US EPA or India CPCB scale, health advice for your situation, a 48-hour forecast and an assistant that answers plain-language questions.</p>
+      <p><sub>TypeScript · Vite · Open-Meteo · 392 tests</sub><br>
+      <a href="https://urban-air-quality-assistant-rk3o.onrender.com">Live site ↗</a> · <a href="https://github.com/raghavjangid72309-svg/urban-air-quality-assistant">Code</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://sharegrid-9tiw.vercel.app"><img src="assets/sharegrid.jpg" alt="ShareGrid sign-in screen"></a>
+      <h3>ShareGrid</h3>
+      <p>A campus workspace for sharing equipment. Students browse electronics, lab gear and tools, then book what they need.</p>
+      <p><sub>Next.js · TypeScript · Supabase</sub><br>
+      <a href="https://sharegrid-9tiw.vercel.app">Live site ↗</a> · <a href="https://github.com/raghavjangid72309-svg/sharegrid">Code</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://brand-sentinel-ai.vercel.app"><img src="assets/brandsentinel.jpg" alt="BrandSentinel AI home screen"></a>
+      <h3>BrandSentinel AI</h3>
+      <p>Reviews marketing copy and ad creatives against a brand’s guidelines, flags risky claims and explains what to fix before anything goes live.</p>
+      <p><sub>Next.js · TypeScript · AI</sub><br>
+      <a href="https://brand-sentinel-ai.vercel.app">Live site ↗</a> · <a href="https://github.com/raghavjangid72309-svg/BrandSentinel-AI">Code</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://nexus-dashboard-chi-five.vercel.app"><img src="assets/nexus.jpg" alt="Nexus dashboard"></a>
+      <h3>Nexus</h3>
+      <p>A personal productivity workspace with a daily task list, progress tracking and a 25-minute focus timer.</p>
+      <p><sub>Next.js · TypeScript</sub><br>
+      <a href="https://nexus-dashboard-chi-five.vercel.app">Live site ↗</a> · <a href="https://github.com/raghavjangid72309-svg/nexus-dashboard">Code</a></p>
+    </td>
+  </tr>
+</table>
 
-I enjoy turning ideas into working products in **AI**, **Web Development**, and **Automation** — from AI-powered platforms to full-stack apps and hackathon solutions.
+## More builds
 
-- 🔭 Working on: **AI-powered projects & full-stack apps**
-- 🌱 Learning: **Machine Learning, Next.js, system design**
-- 🤝 Open to: **collaborations, hackathons, open source**
+| Project | What it does | Built with |
+| --- | --- | --- |
+| [**Portfolio**](https://github.com/raghavjangid72309-svg/portfolio) | My site: WebGL ink you can stir, a scroll-driven work section and a champagne dark mode. [Live ↗](https://raghav-portfolio-2zn5.onrender.com) | HTML · CSS · JavaScript · WebGL |
+| [**PricePilot AI**](https://github.com/raghavjangid72309-svg/pricepilot-ai) | Compares live second-hand listings, builds a fair price range and writes an opening offer ready to send. | Next.js · TypeScript · AI |
+| [**TrustLens**](https://github.com/raghavjangid72309-svg/trustlens) | Enter a claim and it sorts live web results into supporting, contradicting and unclear evidence. | Next.js · TypeScript |
+| **LastBite AI** | A food surplus marketplace that connects restaurants with customers to cut food waste. | Next.js · Firebase · AI |
+| **ScamShield AI** | Spots suspicious conversations, pressure tactics and payment requests that look like scams. | Next.js · AI |
+| **CultureKit** | Plans events around your interests, budget and preferences. | Next.js · AI · Qloo |
+| **LearnLoop AI** | An adaptive learning platform that explains things at each student’s level. | Next.js · AI |
+| **PlayNova** | A gaming platform for finding and joining competitive tournaments. | Next.js · Firebase |
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:d11a2a,100:2b6cff&height=4" width="100%" alt="" />
+## Tools I use
 
-## 💻 Tech Stack
+![Python](https://img.shields.io/badge/Python-111214?style=flat-square&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-111214?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-111214?style=flat-square&logo=javascript&logoColor=white)
+![React](https://img.shields.io/badge/React-111214?style=flat-square&logo=react&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-111214?style=flat-square&logo=nextdotjs&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-111214?style=flat-square&logo=nodedotjs&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-111214?style=flat-square&logo=supabase&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-111214?style=flat-square&logo=firebase&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-111214?style=flat-square&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-111214?style=flat-square&logo=css&logoColor=white)
+![WebGL](https://img.shields.io/badge/WebGL-111214?style=flat-square&logo=webgl&logoColor=white)
+![Git](https://img.shields.io/badge/Git-111214?style=flat-square&logo=git&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-111214?style=flat-square&logo=figma&logoColor=white)
+![Canva](https://img.shields.io/badge/Canva-111214?style=flat-square&logo=canva&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-111214?style=flat-square&logo=vercel&logoColor=white)
+![Render](https://img.shields.io/badge/Render-111214?style=flat-square&logo=render&logoColor=white)
 
-<div align="center">
+## On GitHub
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=ffdd54)
-![Next JS](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
-![NodeJS](https://img.shields.io/badge/Node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-039BE5?style=for-the-badge&logo=firebase&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
-![Canva](https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white)
-![Adobe](https://img.shields.io/badge/Adobe-FF0000?style=for-the-badge&logo=adobe&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05033?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+<p>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=raghavjangid72309-svg&show_icons=true&include_all_commits=true&count_private=true&rank_icon=github&theme=transparent&hide_border=true&title_color=888888&icon_color=888888&text_color=888888" alt="GitHub stats">
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=raghavjangid72309-svg&layout=compact&langs_count=8&theme=transparent&hide_border=true&title_color=888888&text_color=888888" alt="Top languages">
+</p>
+<p>
+  <img src="https://streak-stats.demolab.com/?user=raghavjangid72309-svg&hide_border=true&background=00000000&ring=888888&fire=888888&currStreakLabel=888888&currStreakNum=888888&sideLabels=888888&sideNums=888888&dates=888888&stroke=88888855" alt="Contribution streak">
+</p>
 
-</div>
+---
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:d11a2a,100:2b6cff&height=4" width="100%" alt="" />
-
-## 🚀 Featured Projects
-
-<!-- Replace YOUR_REPO_1..4 with your real repo names -->
-<div align="center">
-
-<a href="https://github.com/raghavjangid72309-svg/YOUR_REPO_1"><img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=raghavjangid72309-svg&repo=YOUR_REPO_1&bg_color=0b0f1a&title_color=ff2a2a&icon_color=2b6cff&text_color=ffffff&border_color=ff2a2a" alt="Project 1" /></a>
-<a href="https://github.com/raghavjangid72309-svg/YOUR_REPO_2"><img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=raghavjangid72309-svg&repo=YOUR_REPO_2&bg_color=0b0f1a&title_color=ff2a2a&icon_color=2b6cff&text_color=ffffff&border_color=ff2a2a" alt="Project 2" /></a>
-<a href="https://github.com/raghavjangid72309-svg/YOUR_REPO_3"><img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=raghavjangid72309-svg&repo=YOUR_REPO_3&bg_color=0b0f1a&title_color=ff2a2a&icon_color=2b6cff&text_color=ffffff&border_color=ff2a2a" alt="Project 3" /></a>
-<a href="https://github.com/raghavjangid72309-svg/YOUR_REPO_4"><img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=raghavjangid72309-svg&repo=YOUR_REPO_4&bg_color=0b0f1a&title_color=ff2a2a&icon_color=2b6cff&text_color=ffffff&border_color=ff2a2a" alt="Project 4" /></a>
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:d11a2a,100:2b6cff&height=4" width="100%" alt="" />
-
-## 📊 GitHub Analytics
-
-<div align="center">
-
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=raghavjangid72309-svg&show_icons=true&include_all_commits=true&count_private=true&rank_icon=github&bg_color=0b0f1a&title_color=ff2a2a&icon_color=2b6cff&text_color=ffffff&border_color=ff2a2a" alt="Stats" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=raghavjangid72309-svg&layout=compact&langs_count=8&bg_color=0b0f1a&title_color=ff2a2a&text_color=ffffff&border_color=ff2a2a" alt="Top languages" />
-
-<br/>
-
-<img src="https://streak-stats.demolab.com/?user=raghavjangid72309-svg&background=0B0F1A&ring=FF2A2A&fire=2B6CFF&currStreakLabel=FF2A2A&currStreakNum=FFFFFF&sideLabels=FFFFFF&sideNums=FFFFFF&dates=9CA3AF&border=FF2A2A" alt="Streak" />
-
-<br/>
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=raghavjangid72309-svg&theme=radical" alt="Profile details" />
-
-<br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=raghavjangid72309-svg&bg_color=0b0f1a&color=ff2a2a&line=2b6cff&point=ffffff&area=true&area_color=2b6cff&hide_border=true&custom_title=Contribution%20Graph" width="100%" alt="Activity graph" />
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:d11a2a,100:2b6cff&height=4" width="100%" alt="" />
-
-## 🏆 Trophies
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=raghavjangid72309-svg&theme=radical&no-frame=true&no-bg=true&margin-w=6&column=7" alt="Trophies" />
-</div>
-
-<div align="center">
-
-*"With great power comes great responsibility… and great pull requests."* 🕷️
-
-<a href="mailto:raghavjangid72309@gmail.com"><img src="https://img.shields.io/badge/Let's%20Collaborate-D11A2A?style=for-the-badge&logo=gmail&logoColor=white" alt="Collaborate" /></a>
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:2b6cff,50:1a1033,100:d11a2a&height=140&section=footer" width="100%" alt="footer" />
+<p align="center"><b>Let’s build something.</b> <a href="mailto:raghavjangid72309@gmail.com">raghavjangid72309@gmail.com</a> · <a href="https://raghav-portfolio-2zn5.onrender.com">raghav-portfolio-2zn5.onrender.com</a></p>
